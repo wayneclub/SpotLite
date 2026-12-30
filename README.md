@@ -1,3 +1,5 @@
+> **Archived:** This project has been superseded by [tabetai](https://github.com/wayneclub/tabetai), a Muse skill that compares real table availability, course prices and ratings across local restaurant platforms and books for you. The personalized, aspect-based recommendation explored here now lives in tabetai.
+
 # SpotLite
 
 [![zh](https://img.shields.io/badge/lang-中文-blue)](https://github.com/wayneclub/SpotLite/blob/main/README.zh-Hant.md)

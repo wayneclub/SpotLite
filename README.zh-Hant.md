@@ -1,3 +1,5 @@
+> **已封存：** 本專案已由 [tabetai](https://github.com/wayneclub/tabetai) 取代。tabetai 是 Muse 技能，可跨在地餐廳平台比較即時空位、套餐價格與評分，並直接幫你訂位。這裡探索的個人化面向推薦已併入 tabetai。
+
 # SpotLite: 基於面向分析與個人化排序的旅遊景點周邊餐廳推薦系統
 
 [![en](https://img.shields.io/badge/lang-English-blue)](https://github.com/wayneclub/SpotLite/blob/main/README.md)
